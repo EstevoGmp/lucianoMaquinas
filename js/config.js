@@ -5,7 +5,8 @@ window.SITE = {
   nome: "Luciano Máquinas",
   logoLinha1: "LUCIANO",
   logoLinha2: "MÁQUINAS",
-  logoImagem: "", // ex.: "img/logo.png" (vazio usa o símbolo padrão)
+  logoImagem: "img/cropped-logo.png", // logo para fundo claro (vazio usa o símbolo padrão)
+  logoImagemClara: "img/logo-branco.png", // logo para fundo escuro / rodapé
   cnpj: "54.348.914/0001-77",
   endereco: ["Rua Joaquim Tavares, 40", "Bairro Universitário", "Ubá / MG"],
   whatsappNumero: "5532999501972", // só números, com 55 + DDD
@@ -14,7 +15,6 @@ window.SITE = {
   mapaBusca: "Rua Joaquim Tavares, 40, Ubá, MG, Brasil", // local que aparece no mapa do Contato
   email: "contato@lucianomaquinas.com.br",
   creditos: "Desenvolvido por Estevão Marques",
-  creditosSigla: "EM", // letras dentro do círculo do rodapé
 
   // Vídeos: volume inicial (0 = mudo, 1 = máximo) e pausa automática ao sair da tela
   volumeInicial: 0.3,
@@ -37,13 +37,16 @@ window.SITE = {
   // Links de Shorts (youtube.com/shorts/...) são reconhecidos sozinhos e abrem na vertical.
   videos: {
     esprinter1: "fkOJkB91CBA",
-    esprinter2: "EqPe742AGKo",
+    esprinter2: "g3R2IwscO00",
     lrtech: "videos/MostragemLrtech.mp4",
     polo: "rZl2ZybFEog",
     sprinter: "videos/sprinterpara4p.mp4",
   },
 
-  // Se você colou só o ID de um Short, coloque o nome dele aqui para abrir na vertical.
-  // Nomes: esprinter1, esprinter2, lrtech, polo, sprinter, formobile1, formobile2
+  // Capas personalizadas opcionais para vídeos (ex.: lrtech: "img/capa-lrtech.jpg")
+  capas: {},
+
+  // Se você colou só o ID de um Short do YouTube, coloque o nome dele aqui para abrir na vertical.
+  // Nomes: esprinter1, esprinter2, lrtech, polo, sprinter
   shorts: [],
 };

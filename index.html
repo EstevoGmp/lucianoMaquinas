@@ -11,15 +11,17 @@
       name="description"
       content="Luciano Máquinas, representante da Sul Americana em Ubá, MG. Máquinas novas, usadas e importadas para marcenarias e indústrias moveleiras, com peças de reposição e assistência técnica."
     />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#0f172a" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Luciano Máquinas" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Luciano Máquinas" />
     <meta
       property="og:description"
       content="Luciano Máquinas, representante da Sul Americana em Ubá, MG. Máquinas novas, usadas e importadas para marcenarias e indústrias moveleiras, com peças de reposição e assistência técnica."
     />
-    <!-- Imagem de compartilhamento (WhatsApp/Facebook): depois de publicar, troque pelo endereço completo, ex.: https://seusite.com.br/img/compartilhamento.jpg -->
+    <!-- Imagem de compartilhamento (WhatsApp/Facebook): depois de publicar, troque pelo endereço completo, ex.: https://lucianomaquinas.com.br/img/compartilhamento.jpg -->
     <meta property="og:image" content="img/compartilhamento.jpg" />
     <link
       rel="icon"
@@ -31,8 +33,33 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Luciano Máquinas",
+        "description": "Representante da Sul Americana desde 2010. Máquinas novas, usadas e importadas para marcenarias e indústrias moveleiras, com peças de reposição e assistência técnica.",
+        "telephone": "+55-32-99950-1972",
+        "email": "contato@lucianomaquinas.com.br",
+        "taxID": "54.348.914/0001-77",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Joaquim Tavares, 40 - Bairro Universitário",
+          "addressLocality": "Ubá",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        }
+      }
+    </script>
   </head>
   <body data-page="inicio">
     <div id="site-header"></div>
@@ -40,9 +67,15 @@
     <!-- ===== CONTEÚDO DA PÁGINA: edite os textos aqui ===== -->
     <main>
       <div class="pg on" id="p-inicio">
-        <!-- BANNER: foto img/inicio-01-... -->
+        <!-- BANNER: foto img/HERO.jpg -->
         <div class="hero">
-          <div class="im or" data-img="img/HERO.png">
+          <div class="im or has">
+            <img
+              src="img/HERO.jpg"
+              alt="Luciano em frente à máquina Sul Americana"
+              fetchpriority="high"
+              decoding="async"
+            />
             <span>Banner: Luciano em frente à máquina Sul Americana</span>
           </div>
           <div class="hero-txt">
@@ -65,27 +98,31 @@
           <!-- VÍDEOS (IDs em js/config.js) -->
           <div class="vrow">
             <button
+              type="button"
               class="vid"
               data-v="esprinter1"
               data-t="Esprinter para 4 peças por vez trabalhando"
             >
               <span class="t">Esprinter para 4 peças por vez, trabalhando</span
-              ><span class="p"></span>
+              ><span class="p" aria-hidden="true"></span>
             </button>
             <button
+              type="button"
               class="vid"
               data-v="esprinter2"
               data-t="Esprinter automatizada para 4 peças por vez"
             >
               <span class="t">Esprinter automatizada para 4 peças por vez</span
-              ><span class="p"></span>
+              ><span class="p" aria-hidden="true"></span>
             </button>
           </div>
         </div>
         <!-- TRÊS COLUNAS: Novas / Usadas / Importadas -->
         <div class="tri">
           <div class="rv">
-            <div class="ic">▤</div>
+            <div class="ic" aria-hidden="true">
+              <i class="fa-solid fa-gears"></i>
+            </div>
             <h3>Máquinas Novas</h3>
             <p>
               Nossas máquinas industriais novas oferecem o máximo em eficiência
@@ -95,7 +132,9 @@
             </p>
           </div>
           <div class="rv">
-            <div class="ic">▤</div>
+            <div class="ic" aria-hidden="true">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
             <h3>Máquinas Usadas</h3>
             <p>
               Uma oportunidade única para adquirir equipamentos de qualidade com
@@ -105,7 +144,9 @@
             </p>
           </div>
           <div class="rv">
-            <div class="ic">▤</div>
+            <div class="ic" aria-hidden="true">
+              <i class="fa-solid fa-globe"></i>
+            </div>
             <h3>Máquinas Importadas</h3>
             <p>
               Nossas máquinas importadas são sinônimo de excelência e inovação.
@@ -127,42 +168,90 @@
         </div>
         <div class="w">
           <div class="th">
-            <div class="im or" data-img="img/inicio-02-foto-1.jpg">
+            <div class="im or has">
+              <img
+                src="img/inicio-02-foto-1.jpg"
+                alt="Máquina Linha Sul Americana - Foto 1"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 1</span>
             </div>
-            <div class="im or" data-img="img/inicio-03-foto-2.jpg">
+            <div class="im or has">
+              <img
+                src="img/inicio-03-foto-2.jpg"
+                alt="Máquina Linha Sul Americana - Foto 2"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 2</span>
             </div>
-            <div class="im or" data-img="img/inicio-04-foto-3.jpg">
+            <div class="im or has">
+              <img
+                src="img/inicio-04-foto-3.jpg"
+                alt="Máquina Linha Sul Americana - Foto 3"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 3</span>
             </div>
-            <div class="im or" data-img="img/inicio-05-foto-4.jpg">
+            <div class="im or has">
+              <img
+                src="img/inicio-05-foto-4.jpg"
+                alt="Máquina Linha Sul Americana - Foto 4"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 4</span>
             </div>
           </div>
         </div>
-        <div class="band" style="margin-top: 0">
+        <div class="band band-flush">
           <h2>Luciano Máquinas</h2>
           <h3>Linha DAMAEQ</h3>
           <small>LIXADEIRAS, TÚNEIS, LINHA COMPLETA PARA PINTURA UV</small>
         </div>
         <div class="w">
           <div class="th">
-            <div class="im bl" data-img="img/inicio-06-foto-1.jpg">
+            <div class="im bl has">
+              <img
+                src="img/inicio-06-foto-1.jpg"
+                alt="Máquina Linha DAMAEQ - Foto 1"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 1</span>
             </div>
-            <div class="im bl" data-img="img/inicio-07-foto-2.jpg">
+            <div class="im bl has">
+              <img
+                src="img/inicio-07-foto-2.jpg"
+                alt="Máquina Linha DAMAEQ - Foto 2"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 2</span>
             </div>
-            <div class="im bl" data-img="img/inicio-08-foto-3.jpg">
+            <div class="im bl has">
+              <img
+                src="img/inicio-08-foto-3.jpg"
+                alt="Máquina Linha DAMAEQ - Foto 3"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 3</span>
             </div>
-            <div class="im bl" data-img="img/inicio-09-foto-4.jpg">
+            <div class="im bl has">
+              <img
+                src="img/inicio-09-foto-4.jpg"
+                alt="Máquina Linha DAMAEQ - Foto 4"
+                loading="lazy"
+                decoding="async"
+              />
               <span>Foto 4</span>
             </div>
           </div>
         </div>
-        <div class="band" style="margin-top: 0">
+        <div class="band band-flush">
           <h2>Luciano Máquinas</h2>
           <h3>Linha Importada</h3>
         </div>
@@ -170,44 +259,62 @@
           <div class="two">
             <div>
               <h2>LRTech Tecnology Brasil</h2>
-              <p style="font-size: 11px">
+              <p>
                 A X Tech LR é a divisão responsável pela linha de máquinas
                 importadas no Brasil. Garantimos a você confiança, segurança,
                 qualidade e superioridade tecnológica dos equipamentos.
               </p>
               <div class="mini">
-                <div class="im bl" data-img="img/inicio-10-foto.jpg">
+                <div class="im bl has">
+                  <img
+                    src="img/inicio-10-foto.jpg"
+                    alt="Linha importada LRTech - Foto 1"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <span>Foto</span>
                 </div>
-                <div class="im bl" data-img="img/inicio-11-foto.jpg">
+                <div class="im bl has">
+                  <img
+                    src="img/inicio-11-foto.jpg"
+                    alt="Linha importada LRTech - Foto 2"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <span>Foto</span>
                 </div>
               </div>
-              <div class="lg im" data-img="img/inicio-12-logo-lrtech.jpg">
+              <div class="lg im has">
+                <img
+                  src="img/inicio-12-logo-lrtech.png"
+                  alt="LRTech Tecnology Brasil"
+                  loading="lazy"
+                  decoding="async"
+                />
                 <span>LRTech Tecnology Brasil</span>
               </div>
             </div>
             <button
-              class="vid"
-              style="aspect-ratio: 4/3"
+              type="button"
+              class="vid vid-4x3"
               data-v="lrtech"
               data-t="LRTech Tecnology Brasil"
             >
               <span class="t">LRTech Tecnology Brasil</span
-              ><span class="p"></span>
+              ><span class="p" aria-hidden="true"></span>
             </button>
           </div>
         </div>
         <div class="dark">
-          <div class="w" style="padding-top: 28px; padding-bottom: 28px">
+          <div class="w dark-w">
             <button
-              class="vid"
-              style="aspect-ratio: 16/8"
+              type="button"
+              class="vid vid-wide"
               data-v="polo"
               data-t="Polo Moveleiro de Ubá, MG"
             >
               <span class="t">Polo Moveleiro de Ubá, MG.</span
-              ><span class="p"></span>
+              ><span class="p" aria-hidden="true"></span>
             </button>
           </div>
         </div>
@@ -215,23 +322,35 @@
           <div class="two sp">
             <div>
               <h2>Esprinter para 4 peças por vez</h2>
-              <p style="font-size: 11px">
+              <p>
                 A esquadra bordos Esprinter trabalha com 4 peças por vez: cola a
                 borda, divide a peça ao meio e divide o filete ao meio.
               </p>
-              <a class="logo" href="index.html"
-                ><svg><use href="#lm" /></svg
-                ><span>LUCIANO<br />MÁQUINAS</span></a
-              >
+              <a class="logo" href="index.html" aria-label="Luciano Máquinas">
+                <img
+                  src="img/cropped-logo.png"
+                  alt="Luciano Máquinas"
+                  class="logo-img logo-dark"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  src="img/logo-branco.png"
+                  alt="Luciano Máquinas"
+                  class="logo-img logo-light"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
             </div>
             <button
-              class="vid"
-              style="aspect-ratio: 3/4; max-height: 420px"
+              type="button"
+              class="vid vid-portrait"
               data-v="sprinter"
               data-t="Esprinter para 4 peças por vez"
             >
               <span class="t">Esprinter para 4 peças por vez</span
-              ><span class="p"></span>
+              ><span class="p" aria-hidden="true"></span>
             </button>
           </div>
         </div>
@@ -253,13 +372,31 @@
             cada etapa da produção.
           </p>
           <div class="lg3">
-            <div class="im" data-img="img/logo-sul-americana.png">
+            <div class="im has">
+              <img
+                src="img/logo-sul-americana.png"
+                alt="Sul Americana 48 anos"
+                loading="lazy"
+                decoding="async"
+              />
               <span>SUL AMERICANA<br />48 anos</span>
             </div>
-            <div class="im" data-img="img/logo-damaeq.png">
+            <div class="im has">
+              <img
+                src="img/logo-damaeq.png"
+                alt="DAMAEQ"
+                loading="lazy"
+                decoding="async"
+              />
               <span>DAMAEQ</span>
             </div>
-            <div class="im" data-img="img/inicio-12-logo-lrtech.png">
+            <div class="im has">
+              <img
+                src="img/inicio-12-logo-lrtech.png"
+                alt="LRTech Tecnology Brasil"
+                loading="lazy"
+                decoding="async"
+              />
               <span>LRTech Tecnology Brasil</span>
             </div>
           </div>

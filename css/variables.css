@@ -1,9 +1,75 @@
 /* =====================================================
-   CORES E AJUSTES GERAIS: edite aqui para mudar o visual
-   --purple  = títulos roxos      --coral = menu e detalhes
-   --green   = links verdes do rodapé
-   Logo abaixo: bloco "@media (prefers-color-scheme:dark)" = modo escuro
+   PALETA INDUSTRIAL PROFISSIONAL (B2B Máquinas & Indústria)
+   Inspirada em fabricantes industriais (aço, grafite e laranja técnico):
+   --bg           = branco arquitetônico frio (#f8fafc)
+   --header-bg    = branco puro para topo limpo e técnico
+   --band-bg      = azul-aço escuro / grafite industrial (#0f172a)
+   --purple       = azul-aço industrial (#1e3a5f) — títulos e destaques
+   --purple-deep  = azul-aço profundo (#1e3a5f) — hover da seção .tri
+   --coral        = laranja industrial (#d95d1e) — CTAs e acentos (harmoniza com a Sul Americana)
+   --green        = verde atendimento (#4ade80 no rodapé escuro)
    ===================================================== */
-:root{--bg:#fff;--text:#4a4a55;--head:#111;--card:#fff;--line:#e3e3ea;--purple:#5a5e96;--coral:#f0645a;--green:#5fd068;--black:#000;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15161c;--text:#c3c5d2;--head:#fff;--card:#1e2028;--line:#2e3040;--purple:#9ea3e6;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#15161c;--text:#c3c5d2;--head:#fff;--card:#1e2028;--line:#2e3040;--purple:#9ea3e6;color-scheme:dark}
+:root {
+  --bg: #f8fafc;
+  --header-bg: #ffffff;
+  --band-bg: #0f172a;
+  --band-soft: #1e293b;
+  --card: #ffffff;
+  --line: #e2e8f0;
+  --line-dark: #1e293b;
+  --head: #0f172a;
+  --text: #334155;
+  --muted: #64748b;
+  --on-dark: #f8fafc;
+  --on-dark-muted: #cbd5e1;
+  --on-dark-subtle: #94a3b8;
+  --purple: #1e3a5f;
+  --purple-deep: #1e3a5f;
+  --coral: #d95d1e;
+  --coral-hover: #bf4e15;
+  --green: #4ade80;
+  --wa: #16a34a;
+  --black: #0f172a;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120;
+    --header-bg: #0f172a;
+    --band-bg: #070c17;
+    --band-soft: #162032;
+    --card: #131c2e;
+    --line: #1e293b;
+    --line-dark: #1e293b;
+    --head: #f1f5f9;
+    --text: #cbd5e1;
+    --muted: #94a3b8;
+    --purple: #60a5fa;
+    --purple-deep: #1e3a5f;
+    --coral: #ea6b2b;
+    --coral-hover: #f97316;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1120;
+  --header-bg: #0f172a;
+  --band-bg: #070c17;
+  --band-soft: #162032;
+  --card: #131c2e;
+  --line: #1e293b;
+  --line-dark: #1e293b;
+  --head: #f1f5f9;
+  --text: #cbd5e1;
+  --muted: #94a3b8;
+  --purple: #60a5fa;
+  --purple-deep: #1e3a5f;
+  --coral: #ea6b2b;
+  --coral-hover: #f97316;
+  color-scheme: dark;
+}

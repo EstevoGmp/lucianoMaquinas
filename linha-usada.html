@@ -11,15 +11,17 @@
       name="description"
       content="Veja as máquinas usadas à venda: esquadra bordos, seccionadora e centro de usinagem."
     />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#0f172a" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Luciano Máquinas" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Linha Usada | Luciano Máquinas" />
     <meta
       property="og:description"
       content="Veja as máquinas usadas à venda: esquadra bordos, seccionadora e centro de usinagem."
     />
-    <!-- Imagem de compartilhamento (WhatsApp/Facebook): depois de publicar, troque pelo endereço completo, ex.: https://seusite.com.br/img/compartilhamento.jpg -->
+    <!-- Imagem de compartilhamento (WhatsApp/Facebook): depois de publicar, troque pelo endereço completo, ex.: https://lucianomaquinas.com.br/img/compartilhamento.jpg -->
     <meta property="og:image" content="img/compartilhamento.jpg" />
     <link
       rel="icon"
@@ -40,105 +42,156 @@
     <!-- ===== CONTEÚDO DA PÁGINA: edite os textos aqui ===== -->
     <main>
       <div class="pg on" id="p-linha-usada">
+        <div class="ttl">
+          <h1>Linha Usada</h1>
+          <p>Equipamentos revisados e prontos para produção</p>
+        </div>
         <div class="lu">
           <!-- CARDS À VENDA: copie um bloco "cc" para adicionar máquina -->
           <div class="cards">
-            <div class="cc w1">
+            <article class="cc">
               <small>À venda</small>
               <h2>Esquadra Bordos</h2>
-              <div class="car" data-c>
-                <div
-                  class="im bl on"
-                  data-img="img/linha-usada-01-esquadra-bordos-foto-1.jpg"
-                >
+              <div
+                class="car"
+                data-c
+                role="region"
+                aria-roledescription="carrossel"
+                aria-label="Fotos da Esquadra Bordos"
+              >
+                <div class="im bl has on">
+                  <img
+                    src="img/linha-usada-01-esquadra-bordos-foto-1.jpg"
+                    alt="Esquadra bordos, foto 1"
+                    decoding="async"
+                  />
                   <span>Esquadra bordos, foto 1</span>
                 </div>
-                <div
-                  class="im bl"
-                  data-img="img/linha-usada-02-esquadra-bordos-foto-2.jpg"
-                >
+                <div class="im bl has">
+                  <img
+                    src="img/linha-usada-02-esquadra-bordos-foto-2.jpg"
+                    alt="Esquadra bordos, foto 2"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <span>Esquadra bordos, foto 2</span>
                 </div>
-                <div
-                  class="im bl"
-                  data-img="img/linha-usada-03-esquadra-bordos-foto-3.jpg"
-                >
+                <div class="im bl has">
+                  <img
+                    src="img/linha-usada-03-esquadra-bordos-foto-3.jpg"
+                    alt="Esquadra bordos, foto 3"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <span>Esquadra bordos, foto 3</span>
                 </div>
-                <button class="a" aria-label="Anterior">‹</button
-                ><button class="b" aria-label="Próxima">›</button>
+                <button type="button" class="a" aria-label="Foto anterior">
+                  ‹
+                </button>
+                <button type="button" class="b" aria-label="Próxima foto">
+                  ›
+                </button>
               </div>
-              <div class="dots"></div>
+              <div class="dots" role="tablist" aria-label="Selecionar foto"></div>
               <a
                 class="btn"
                 data-wa="Olá! Vi a Esquadra Bordos no site e gostaria de mais informações."
                 >Tenho interesse</a
               >
-            </div>
-            <div class="cc g1">
+            </article>
+
+            <article class="cc">
               <small>À venda</small>
               <h2>Seccionadora</h2>
-              <div class="car" data-c>
-                <div
-                  class="im or on"
-                  data-img="img/linha-usada-04-seccionadora-foto-1.jpg"
-                >
+              <div
+                class="car"
+                data-c
+                role="region"
+                aria-roledescription="carrossel"
+                aria-label="Fotos da Seccionadora"
+              >
+                <div class="im or has on">
+                  <img
+                    src="img/linha-usada-04-seccionadora-foto-1.jpg"
+                    alt="Seccionadora, foto 1"
+                    decoding="async"
+                  />
                   <span>Seccionadora, foto 1</span>
                 </div>
-                <div
-                  class="im or"
-                  data-img="img/linha-usada-05-seccionadora-foto-2.jpg"
-                >
+                <div class="im or has">
+                  <img
+                    src="img/linha-usada-05-seccionadora-foto-2.jpg"
+                    alt="Seccionadora, foto 2"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <span>Seccionadora, foto 2</span>
                 </div>
-                <div
-                  class="im or"
-                  data-img="img/linha-usada-06-seccionadora-foto-3.jpg"
-                >
+                <div class="im or has">
+                  <img
+                    src="img/linha-usada-06-seccionadora-foto-3.jpg"
+                    alt="Seccionadora, foto 3"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <span>Seccionadora, foto 3</span>
                 </div>
-                <button class="a" aria-label="Anterior">‹</button
-                ><button class="b" aria-label="Próxima">›</button>
+                <button type="button" class="a" aria-label="Foto anterior">
+                  ‹
+                </button>
+                <button type="button" class="b" aria-label="Próxima foto">
+                  ›
+                </button>
               </div>
-              <div class="dots"></div>
+              <div class="dots" role="tablist" aria-label="Selecionar foto"></div>
               <a
                 class="btn"
                 data-wa="Olá! Vi a Seccionadora no site e gostaria de mais informações."
                 >Tenho interesse</a
               >
-            </div>
-          </div>
-        </div>
-        <div class="w" style="padding: 60px 0">
-          <div class="cards" style="max-width: none">
-            <div class="cc w1" style="background: none; color: var(--head)">
+            </article>
+
+            <article class="cc">
               <small>À venda</small>
-              <h2 style="color: var(--head)">Centro de Usinagem</h2>
-              <div class="car" data-c style="aspect-ratio: 3/4">
-                <div
-                  class="im on"
-                  data-img="img/linha-usada-07-centro-de-usinagem-foto-1.jpg"
-                  style="background: #8a8f9c"
-                >
+              <h2>Centro de Usinagem</h2>
+              <div
+                class="car"
+                data-c
+                role="region"
+                aria-roledescription="carrossel"
+                aria-label="Fotos do Centro de Usinagem"
+              >
+                <div class="im has on">
+                  <img
+                    src="img/linha-usada-07-centro-de-usinagem-foto-1.jpg"
+                    alt="Centro de usinagem, foto 1"
+                    decoding="async"
+                  />
                   <span>Centro de usinagem, foto 1</span>
                 </div>
-                <div
-                  class="im"
-                  data-img="img/linha-usada-08-centro-de-usinagem-foto-2.jpg"
-                  style="background: #6b7280"
-                >
+                <div class="im has">
+                  <img
+                    src="img/linha-usada-08-centro-de-usinagem-foto-2.jpg"
+                    alt="Centro de usinagem, foto 2"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   <span>Centro de usinagem, foto 2</span>
                 </div>
-                <button class="a" aria-label="Anterior">‹</button
-                ><button class="b" aria-label="Próxima">›</button>
+                <button type="button" class="a" aria-label="Foto anterior">
+                  ‹
+                </button>
+                <button type="button" class="b" aria-label="Próxima foto">
+                  ›
+                </button>
               </div>
-              <div class="dots"></div>
+              <div class="dots" role="tablist" aria-label="Selecionar foto"></div>
               <a
                 class="btn"
                 data-wa="Olá! Vi o Centro de Usinagem no site e gostaria de mais informações."
                 >Tenho interesse</a
               >
-            </div>
+            </article>
           </div>
         </div>
       </div>

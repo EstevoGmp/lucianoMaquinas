@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Depois de publicar, ajuste o domínio abaixo se necessário:
+Sitemap: https://lucianomaquinas.com.br/sitemap.xml
