@@ -1,0 +1,9 @@
+Coloque aqui os vídeos gravados (ex.: lrtech.mp4, sprinter.mp4).
+Depois, em js/config.js, escreva o caminho no vídeo correspondente:
+  lrtech: "videos/lrtech.mp4",
+  sprinter: "videos/sprinter.mp4",
+
+Dicas:
+- Use .mp4 (H.264 + áudio AAC): toca em qualquer navegador e celular.
+- Reduza o tamanho antes (HandBrake, gratuito, preset "Fast 720p30"). Ideal: abaixo de 30 MB.
+- Muitas hospedagens limitam o tamanho do arquivo. Se ficar pesado, suba no YouTube e cole o link no config.js.

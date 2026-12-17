@@ -1,0 +1,9 @@
+/* =====================================================
+   CORES E AJUSTES GERAIS: edite aqui para mudar o visual
+   --purple  = títulos roxos      --coral = menu e detalhes
+   --green   = links verdes do rodapé
+   Logo abaixo: bloco "@media (prefers-color-scheme:dark)" = modo escuro
+   ===================================================== */
+:root{--bg:#fff;--text:#4a4a55;--head:#111;--card:#fff;--line:#e3e3ea;--purple:#5a5e96;--coral:#f0645a;--green:#5fd068;--black:#000;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15161c;--text:#c3c5d2;--head:#fff;--card:#1e2028;--line:#2e3040;--purple:#9ea3e6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15161c;--text:#c3c5d2;--head:#fff;--card:#1e2028;--line:#2e3040;--purple:#9ea3e6;color-scheme:dark}

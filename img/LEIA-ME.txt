@@ -1,0 +1,42 @@
+Coloque aqui as fotos com EXATAMENTE estes nomes (.jpg, .jpeg, .png ou .webp).
+Elas aparecem sozinhas no lugar certo, sem mexer no código.
+Logo: salve como logo.png e coloque "img/logo.png" em logoImagem no js/config.js.
+
+
+[index.html]
+  HERO.png   (Banner: Luciano em frente à máquina Sul Americana)
+  inicio-02-foto-1.png   (Foto 1)
+  inicio-03-foto-2.png   (Foto 2)
+  inicio-04-foto-3.png   (Foto 3)
+  inicio-05-foto-4.png   (Foto 4)
+  inicio-06-foto-1.png   (Foto 1)
+  inicio-07-foto-2.png   (Foto 2)
+  inicio-08-foto-3.png   (Foto 3)
+  inicio-09-foto-4.png   (Foto 4)
+  inicio-10-foto.png   (Foto)
+  inicio-11-foto.png   (Foto)
+
+[sobre.html]
+  sobre-01-foto-luciano.jpg   (Foto: Luciano)
+
+[linha-usada.html]
+  linha-usada-01-esquadra-bordos-foto-1.jpg   (Esquadra bordos, foto 1)
+  linha-usada-02-esquadra-bordos-foto-2.jpg   (Esquadra bordos, foto 2)
+  linha-usada-03-esquadra-bordos-foto-3.jpg   (Esquadra bordos, foto 3)
+  linha-usada-04-seccionadora-foto-1.jpg   (Seccionadora, foto 1)
+  linha-usada-05-seccionadora-foto-2.jpg   (Seccionadora, foto 2)
+  linha-usada-06-seccionadora-foto-3.jpg   (Seccionadora, foto 3)
+  linha-usada-07-centro-de-usinagem-foto-1.jpg   (Centro de usinagem, foto 1)
+  E   (Centro de usinagem, foto 2)
+
+[servicos.html]
+  servicos-01-foto-equipe-no-estande.jpg   (Foto: equipe no estande)
+  servicos-02-foto-peca-de-reposicao.jpg   (Foto: peça de reposição)
+  servicos-03-foto-turma-com-certificados.jpg   (Foto: turma com certificados)
+
+[evento.html]
+  evento-01-foto-1-sul-americana-48-anos.jpg   (Foto 1: Sul Americana 48 anos)
+  evento-02-foto-2-estande-sul-americana.jpg   (Foto 2: estande Sul Americana)
+  evento-03-foto-3-com-visitantes.jpg   (Foto 3: com visitantes)
+
+Extra: compartilhamento.jpg = imagem que aparece ao compartilhar o link no WhatsApp (1200x630).
