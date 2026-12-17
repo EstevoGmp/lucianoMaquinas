@@ -14,7 +14,7 @@ window.SITE = {
   mensagemWhatsapp: "Olá! Vim pelo site e gostaria de mais informações.",
   mapaBusca: "Rua Joaquim Tavares, 40, Ubá, MG, Brasil", // local que aparece no mapa do Contato
   email: "contato@lucianomaquinas.com.br",
-  creditos: "Desenvolvido por Estevão Marques",
+  creditos: "Desenvolvido por EM",
 
   // Vídeos: volume inicial (0 = mudo, 1 = máximo) e pausa automática ao sair da tela
   volumeInicial: 0.3,
